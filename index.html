@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Ola Aluko — Senior Machine Learning Engineer specializing in MLOps, Computer Vision, Edge AI, and Enterprise ML Systems. Chicago, IL.">
+    <meta name="keywords"
+        content="Machine Learning, MLOps, AI Engineer, Computer Vision, Edge AI, Deep Learning, PyTorch, TensorFlow">
+    <meta name="author" content="Ola Aluko">
+    <meta name="theme-color" content="#050505">
+    <meta name="color-scheme" content="dark">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Ola Aluko — Senior Machine Learning Engineer">
+    <meta property="og:description" content="Building intelligent systems at scale. MLOps, Computer Vision, Edge AI.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://olaaluko.com">
+    <meta property="og:image" content="https://olaaluko.com/assets/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Ola Aluko — Senior Machine Learning Engineer">
+    <meta name="twitter:description" content="Building intelligent systems at scale. MLOps, Computer Vision, Edge AI.">
+    <meta name="twitter:image" content="https://olaaluko.com/assets/og-image.jpg">
+
+    <title>Ola Aluko — Senior Machine Learning Engineer</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23050505' width='100' height='100' rx='12'/><text x='50' y='68' font-size='50' font-family='serif' font-weight='300' fill='%23c4a35a' text-anchor='middle'>OA</text></svg>">
+    <link rel="apple-touch-icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect fill='%23050505' width='180' height='180' rx='20'/><text x='90' y='115' font-size='80' font-family='serif' font-weight='300' fill='%23c4a35a' text-anchor='middle'>OA</text></svg>">
+
+    <!-- Fonts - Preconnect for performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Syne:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles/main.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js" defer></script>
+
+    <!-- Main Script -->
+    <script src="scripts/main.js" defer></script>
+
+    <style>
+        /* Critical CSS for boot sequence */
+        .hero {
+            opacity: 0;
+        }
+
+        /* Boot sequence locks scroll until complete */
+        .boot-sequence:not(.hidden)~* {
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- ========================================================================
+       TEXTURE OVERLAYS
+       ======================================================================== -->
+    <div class="grain-overlay" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- ========================================================================
+       ATMOSPHERIC BACKGROUND
+       ======================================================================== -->
+    <div class="atmosphere" aria-hidden="true">
+        <div class="atmosphere__gradient"></div>
+    </div>
+
+    <!-- ========================================================================
+       NAVIGATION
+       ======================================================================== -->
+    <nav class="nav" aria-label="Main navigation">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#work" class="nav__link">Work</a>
+        <a href="#stack" class="nav__link">Stack</a>
+        <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+
+    <!-- ========================================================================
+       BOOT SEQUENCE
+       ======================================================================== -->
+    <div class="boot-sequence" role="presentation" aria-label="Loading">
+        <p class="boot-text">Initializing system...</p>
+        <h1 class="boot-name">Ola Aluko</h1>
+        <div class="boot-line"></div>
+    </div>
+
+    <!-- ========================================================================
+       HERO SECTION
+       ======================================================================== -->
+    <section class="hero perspective-container" id="hero">
+        <div class="hero__content container">
+            <h1 class="hero__name">
+                <span class="hero__name-line">
+                    <span class="hero__name-text">Ola</span>
+                </span>
+                <span class="hero__name-line">
+                    <span class="hero__name-text">Aluko</span>
+                </span>
+            </h1>
+
+            <p class="hero__role">Senior Machine Learning Engineer</p>
+
+            <p class="hero__location">
+                <span class="sr-only">Location:</span>
+                Chicago, IL
+            </p>
+        </div>
+
+        <div class="hero__scroll-hint">
+            <span class="hero__scroll-text">Scroll</span>
+            <div class="hero__scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ========================================================================
+       ABOUT / PROFILE SECTION
+       ======================================================================== -->
+    <section class="section section--fold" id="about">
+        <div class="container container--narrow">
+            <header class="section__header">
+                <span class="section__label">About</span>
+                <h2 class="section__title">Engineering Intelligence<br>at Scale</h2>
+            </header>
+
+            <div class="profile">
+                <div class="profile__intro">
+                    <p>
+                        I architect <strong>production-grade ML systems</strong> that bridge theoretical research
+                        and enterprise deployment. With deep expertise spanning <strong>Computer Vision</strong>,
+                        <strong>MLOps</strong>, and <strong>Edge AI</strong>, I've led teams and designed
+                        large-scale inference architectures that operate at the intersection of precision and scale.
+                    </p>
+                    <p style="margin-top: var(--space-6);">
+                        My work focuses on building systems that are not just intelligent, but
+                        <strong>reliable, maintainable, and deployable</strong> — from research prototype to
+                        production traffic.
+                    </p>
+                </div>
+
+                <div class="profile__experience">
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">Honeywell</h3>
+                        <p class="experience-item__role">AI & MLOps Engineer</p>
+                        <span class="experience-item__period">Enterprise ML Infrastructure</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">McGraw Hill Education</h3>
+                        <p class="experience-item__role">Team Lead, Machine Learning</p>
+                        <span class="experience-item__period">Led 14 Engineers</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">Anheuser-Busch InBev</h3>
+                        <p class="experience-item__role">Machine Learning Engineer</p>
+                        <span class="experience-item__period">Computer Vision Systems</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section__divider"></div>
+
+    <!-- ========================================================================
+       SELECTED WORK
+       ======================================================================== -->
+    <section class="section section--fold" id="work">
+        <div class="container">
+            <header class="section__header">
+                <span class="section__label">Selected Work</span>
+                <h2 class="section__title">Systems Built<br>to Endure</h2>
+            </header>
+
+            <div class="projects-grid">
+
+                <!-- Project 1: OmniSense AI -->
+                <article class="project-artifact">
+                    <div class="project-artifact__visual">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=80"
+                            alt="Multimodal AI system visualization" class="project-artifact__image" loading="lazy">
+                    </div>
+                    <div class="project-artifact__content">
+                        <span class="project-artifact__index">01</span>
+                        <h3 class="project-artifact__title">OmniSense AI</h3>
+                        <p class="project-artifact__description">
+                            Multimodal intelligent analysis system. Cross-modal reasoning across text,
+                            vision, and audio using unified LLM architecture with document-grounded RAG pipeline.
+                        </p>
+                        <div class="project-artifact__tags">
+                            <span class="project-artifact__tag">Multimodal</span>
+                            <span class="project-artifact__tag">RAG</span>
+                            <span class="project-artifact__tag">Streaming</span>
+                            <span class="project-artifact__tag">FastAPI</span>
+                        </div>
+                        <a href="#" class="project-artifact__demo-btn" aria-label="View OmniSense AI Demo">
+                            <span>View Demo</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 2: Enterprise RAG -->
+                <article class="project-artifact">
+                    <div class="project-artifact__visual">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&q=80"
+                            alt="Enterprise knowledge system architecture" class="project-artifact__image"
+                            loading="lazy">
+                    </div>
+                    <div class="project-artifact__content">
+                        <span class="project-artifact__index">02</span>
+                        <h3 class="project-artifact__title">Enterprise RAG System</h3>
+                        <p class="project-artifact__description">
+                            High-accuracy retrieval-augmented generation for enterprise knowledge bases.
+                            Hybrid search with citation-aware generation and hallucination control.
+                        </p>
+                        <div class="project-artifact__tags">
+                            <span class="project-artifact__tag">Hybrid Retrieval</span>
+                            <span class="project-artifact__tag">Citations</span>
+                            <span class="project-artifact__tag">Vector DB</span>
+                        </div>
+                        <a href="#" class="project-artifact__demo-btn" aria-label="View Enterprise RAG Demo">
+                            <span>View Demo</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 3: End-to-End ML -->
+                <article class="project-artifact">
+                    <div class="project-artifact__visual">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80"
+                            alt="ML pipeline dashboard" class="project-artifact__image" loading="lazy">
+                    </div>
+                    <div class="project-artifact__content">
+                        <span class="project-artifact__index">03</span>
+                        <h3 class="project-artifact__title">End-to-End ML System</h3>
+                        <p class="project-artifact__description">
+                            Production ML pipeline for real estate valuation. Data ingestion through
+                            deployment with experiment tracking, monitoring, and continuous retraining.
+                        </p>
+                        <div class="project-artifact__tags">
+                            <span class="project-artifact__tag">MLflow</span>
+                            <span class="project-artifact__tag">CI/CD</span>
+                            <span class="project-artifact__tag">Monitoring</span>
+                        </div>
+                        <a href="#" class="project-artifact__demo-btn" aria-label="View ML System Demo">
+                            <span>View Demo</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 4: Vehicle Inspection -->
+                <article class="project-artifact">
+                    <div class="project-artifact__visual">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80"
+                            alt="Computer vision vehicle analysis" class="project-artifact__image" loading="lazy">
+                    </div>
+                    <div class="project-artifact__content">
+                        <span class="project-artifact__index">04</span>
+                        <h3 class="project-artifact__title">AI-Powered Vehicle Inspection</h3>
+                        <p class="project-artifact__description">
+                            Real-time damage detection and assessment using edge-deployed computer vision.
+                            Optimized for mobile inference with TensorRT and OpenVINO.
+                        </p>
+                        <div class="project-artifact__tags">
+                            <span class="project-artifact__tag">Edge AI</span>
+                            <span class="project-artifact__tag">TensorRT</span>
+                            <span class="project-artifact__tag">YOLO</span>
+                        </div>
+                        <a href="#" class="project-artifact__demo-btn" aria-label="View Vehicle Inspection Demo">
+                            <span>View Demo</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Project 5: Large-Scale CV -->
+                <article class="project-artifact">
+                    <div class="project-artifact__visual">
+                        <img src="https://images.unsplash.com/photo-1518432031352-d6fc5c10da5a?w=800&q=80"
+                            alt="Distributed cloud infrastructure" class="project-artifact__image" loading="lazy">
+                    </div>
+                    <div class="project-artifact__content">
+                        <span class="project-artifact__index">05</span>
+                        <h3 class="project-artifact__title">Large-Scale Computer Vision</h3>
+                        <p class="project-artifact__description">
+                            Distributed inference infrastructure spanning edge devices and cloud.
+                            Object detection, tracking, and segmentation at enterprise scale.
+                        </p>
+                        <div class="project-artifact__tags">
+                            <span class="project-artifact__tag">Detectron2</span>
+                            <span class="project-artifact__tag">Triton</span>
+                            <span class="project-artifact__tag">AWS SageMaker</span>
+                        </div>
+                        <a href="#" class="project-artifact__demo-btn" aria-label="View Computer Vision Demo">
+                            <span>View Demo</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7V17" />
+                            </svg>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <div class="section__divider"></div>
+
+    <!-- ========================================================================
+       TECH STACK
+       ======================================================================== -->
+    <section class="section section--fold" id="stack">
+        <div class="container">
+            <header class="section__header">
+                <span class="section__label">Tech Stack</span>
+                <h2 class="section__title">Tools of<br>the Trade</h2>
+            </header>
+
+            <div class="tech-stack">
+                <!-- Machine Learning & Deep Learning -->
+                <div class="tech-stack__category">
+                    <h3 class="tech-stack__category-title">Machine Learning</h3>
+                    <div class="tech-stack__items">
+                        <div class="tech-stack__item" title="Python">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" />
+                            </svg>
+                            <span>Python</span>
+                        </div>
+                        <div class="tech-stack__item" title="PyTorch">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12.005 0L4.952 7.053a9.865 9.865 0 000 14.022 9.866 9.866 0 0014.022 0c3.984-3.9 3.986-10.205.085-14.023l-1.744 1.743c2.904 2.905 2.904 7.634 0 10.538s-7.634 2.904-10.538 0-2.904-7.634 0-10.538l4.647-4.646.003 3.411h2.578V0zm4.09 4.058a1.41 1.41 0 00-1.41 1.41 1.41 1.41 0 001.41 1.41 1.41 1.41 0 001.409-1.41 1.41 1.41 0 00-1.41-1.41z" />
+                            </svg>
+                            <span>PyTorch</span>
+                        </div>
+                        <div class="tech-stack__item" title="TensorFlow">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M1.292 5.856L11.54 0v24l-4.095-2.378V7.603l-6.168 3.564.015-5.31zm21.416 5.393l-6.262 3.564v-5.31l6.262 3.564-6.168-3.564V0l10.248 5.856v5.393z" />
+                            </svg>
+                            <span>TensorFlow</span>
+                        </div>
+                        <div class="tech-stack__item" title="Scikit-learn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2.4a9.6 9.6 0 110 19.2 9.6 9.6 0 010-19.2zm-1.8 3.6v12h3.6V6h-3.6z" />
+                            </svg>
+                            <span>Scikit-learn</span>
+                        </div>
+                        <div class="tech-stack__item" title="Hugging Face">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
+                            </svg>
+                            <span>Hugging Face</span>
+                        </div>
+                        <div class="tech-stack__item" title="NumPy">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M10.315 4.876L6.098 2.753l-4.2 2.073 4.326 2.178zM13.685 4.876l4.217-2.123 4.2 2.073-4.326 2.178zM12 8.052l4.092-2.06L12 3.897l-4.092 2.095zM6 14.168V7.875L2 5.795v6.386zM18 14.168l4-2.087V5.795l-4 2.08zM12 21.97l4-2.087V13.6l-4 2.087z" />
+                            </svg>
+                            <span>NumPy</span>
+                        </div>
+                        <div class="tech-stack__item" title="Pandas">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.456zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-9.71h2.623v5.446H8.67z" />
+                            </svg>
+                            <span>Pandas</span>
+                        </div>
+                        <div class="tech-stack__item" title="ONNX">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0L2 6v12l10 6 10-6V6L12 0zm0 2.5l7.5 4.5v9l-7.5 4.5L4.5 16V7l7.5-4.5z" />
+                            </svg>
+                            <span>ONNX</span>
+                        </div>
+                        <div class="tech-stack__item" title="Weights & Biases">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M4.5 7.5a3 3 0 116 0 3 3 0 01-6 0zm9 0a3 3 0 116 0 3 3 0 01-6 0zm-4.5 9a3 3 0 116 0 3 3 0 01-6 0z" />
+                            </svg>
+                            <span>W&B</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Computer Vision -->
+                <div class="tech-stack__category">
+                    <h3 class="tech-stack__category-title">Computer Vision</h3>
+                    <div class="tech-stack__items">
+                        <div class="tech-stack__item" title="OpenCV">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0a5.3 5.3 0 00-5.3 5.3c0 2.93 2.37 5.3 5.3 5.3s5.3-2.37 5.3-5.3A5.3 5.3 0 0012 0zM5.3 8.2a5.3 5.3 0 00-5.3 5.3 5.3 5.3 0 005.3 5.3l4.58-2.65L5.3 8.2zm13.4 0l-4.58 7.95 4.58 2.65a5.3 5.3 0 005.3-5.3 5.3 5.3 0 00-5.3-5.3z" />
+                            </svg>
+                            <span>OpenCV</span>
+                        </div>
+                        <div class="tech-stack__item" title="YOLO">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                            <span>YOLO</span>
+                        </div>
+                        <div class="tech-stack__item" title="Detectron2">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
+                            </svg>
+                            <span>Detectron2</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- MLOps & Infrastructure -->
+                <div class="tech-stack__category">
+                    <h3 class="tech-stack__category-title">MLOps & Infrastructure</h3>
+                    <div class="tech-stack__items">
+                        <div class="tech-stack__item" title="Docker">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M13.983 11.078h2.119a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.119a.185.185 0 00-.185.185v1.888c0 .102.083.185.185.185m-2.954-5.43h2.118a.186.186 0 00.186-.186V3.574a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.186m0 2.716h2.118a.187.187 0 00.186-.186V6.29a.186.186 0 00-.186-.185h-2.118a.185.185 0 00-.185.185v1.887c0 .102.082.185.185.186m-2.93 0h2.12a.186.186 0 00.184-.186V6.29a.185.185 0 00-.185-.185H8.1a.185.185 0 00-.185.185v1.887c0 .102.083.185.185.186m-2.964 0h2.119a.186.186 0 00.185-.186V6.29a.185.185 0 00-.185-.185H5.136a.186.186 0 00-.186.185v1.887c0 .102.084.185.186.186m5.893 2.715h2.118a.186.186 0 00.186-.185V9.006a.186.186 0 00-.186-.186h-2.118a.185.185 0 00-.185.185v1.888c0 .102.082.185.185.185m-2.93 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.083.185.185.185m-2.964 0h2.119a.185.185 0 00.185-.185V9.006a.185.185 0 00-.185-.186h-2.12a.186.186 0 00-.185.186v1.887c0 .102.084.185.186.185m-2.92 0h2.12a.185.185 0 00.184-.185V9.006a.185.185 0 00-.184-.186h-2.12a.185.185 0 00-.184.185v1.888c0 .102.082.185.185.185M23.763 9.89c-.065-.051-.672-.51-1.954-.51-.338.001-.676.03-1.01.087-.248-1.7-1.653-2.53-1.716-2.566l-.344-.199-.226.327c-.284.438-.49.922-.612 1.43-.23.97-.09 1.882.403 2.661-.595.332-1.55.413-1.744.42H.751a.751.751 0 00-.75.748 11.376 11.376 0 00.692 4.062c.545 1.428 1.355 2.48 2.41 3.124 1.18.723 3.1 1.137 5.275 1.137.983.003 1.963-.086 2.93-.266a12.248 12.248 0 003.823-1.389c.98-.567 1.86-1.288 2.61-2.136 1.252-1.418 1.998-2.997 2.553-4.4h.221c1.372 0 2.215-.549 2.68-1.009.309-.293.55-.65.707-1.046l.098-.288z" />
+                            </svg>
+                            <span>Docker</span>
+                        </div>
+                        <div class="tech-stack__item" title="Kubernetes">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M10.204 14.35l.007.01-.999 2.413a5.171 5.171 0 01-2.075-2.597l2.578-.437.004.005a.44.44 0 01.485.606zm-.833-2.129a.44.44 0 00.173-.756l.002-.011L7.585 9.7a5.143 5.143 0 00-.73 3.255l2.514-.725.002-.009zm1.145-1.98a.44.44 0 00.699-.337l.01-.005.15-2.62a5.144 5.144 0 00-3.01 1.442l2.147 1.523.004-.002zm.76 4.91a.44.44 0 00-.752.082l-.005.01-1.618 2.062a5.2 5.2 0 003.263.501l-.882-2.647.003-.003a.44.44 0 00-.009-.005zm1.332-1.057l.005.012-.005.005a.44.44 0 00.292.771l.007.003 2.494.905a5.159 5.159 0 00-.442-2.896l-2.303 1.193-.048.007zm.757-2.678l.007.003a.44.44 0 00.53-.575l.002-.008.608-2.555a5.18 5.18 0 00-2.952.596l1.802 2.542.003-.003z" />
+                                <path
+                                    d="M12 17.5a5.5 5.5 0 110-11 5.5 5.5 0 010 11zm0-13.402c-.406 0-.8.032-1.188.096a.447.447 0 01-.474-.254l-.798-1.924a11.04 11.04 0 00-4.924 2.844l1.258 1.748a.447.447 0 01-.063.555 5.587 5.587 0 00-.805 1.1.447.447 0 01-.457.207l-2.155-.366a11.07 11.07 0 000 5.792l2.155-.367a.447.447 0 01.457.207c.21.395.481.762.805 1.1a.447.447 0 01.063.555l-1.258 1.749a11.04 11.04 0 004.924 2.843l.798-1.923a.447.447 0 01.474-.254c.387.064.782.096 1.187.096.406 0 .8-.032 1.187-.096a.447.447 0 01.474.254l.799 1.923a11.04 11.04 0 004.924-2.843l-1.258-1.749a.447.447 0 01.063-.555c.324-.338.594-.705.805-1.1a.447.447 0 01.457-.207l2.155.367a11.07 11.07 0 000-5.792l-2.155.366a.447.447 0 01-.457-.207 5.587 5.587 0 00-.805-1.1.447.447 0 01-.063-.555l1.258-1.748a11.04 11.04 0 00-4.924-2.844l-.799 1.924a.447.447 0 01-.474.254A7.456 7.456 0 0012 4.098z" />
+                            </svg>
+                            <span>Kubernetes</span>
+                        </div>
+                        <div class="tech-stack__item" title="MLflow">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                            </svg>
+                            <span>MLflow</span>
+                        </div>
+                        <div class="tech-stack__item" title="AWS">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M6.763 10.036c0 .296.032.535.088.71.064.176.144.368.256.576.04.063.056.127.056.183 0 .08-.048.16-.152.24l-.503.335a.383.383 0 01-.208.072c-.08 0-.16-.04-.239-.112a2.47 2.47 0 01-.287-.375 6.18 6.18 0 01-.248-.471c-.622.734-1.405 1.101-2.347 1.101-.67 0-1.205-.191-1.596-.574-.391-.384-.59-.894-.59-1.533 0-.678.239-1.23.726-1.644.487-.415 1.133-.623 1.955-.623.27 0 .55.024.846.064.296.04.6.104.918.176v-.583c0-.607-.127-1.03-.375-1.277-.255-.248-.686-.367-1.3-.367-.28 0-.568.031-.863.103-.295.072-.583.16-.862.272a2.287 2.287 0 01-.28.104.488.488 0 01-.127.023c-.112 0-.168-.08-.168-.247v-.391c0-.128.016-.224.056-.28a.597.597 0 01.224-.167c.279-.144.614-.264 1.005-.36a4.84 4.84 0 011.246-.151c.95 0 1.644.216 2.091.647.439.43.662 1.085.662 1.963v2.586zm-3.24 1.214c.263 0 .534-.048.822-.144.287-.096.543-.271.758-.51.128-.152.224-.32.272-.512.047-.191.08-.423.08-.694v-.335a6.66 6.66 0 00-.735-.136 6.02 6.02 0 00-.75-.048c-.535 0-.926.104-1.19.32-.263.215-.39.518-.39.917 0 .375.095.655.295.846.191.2.47.296.838.296zm6.41.862c-.144 0-.24-.024-.304-.08-.064-.048-.12-.16-.168-.311L7.586 5.55a1.398 1.398 0 01-.072-.32c0-.128.064-.2.191-.2h.783c.151 0 .255.025.31.08.065.048.113.16.16.312l1.342 5.284 1.245-5.284c.04-.16.088-.264.151-.312a.549.549 0 01.32-.08h.638c.152 0 .256.025.32.08.063.048.12.16.151.312l1.261 5.348 1.381-5.348c.048-.16.104-.264.16-.312a.52.52 0 01.311-.08h.743c.127 0 .2.065.2.2 0 .04-.009.08-.017.128a1.137 1.137 0 01-.056.2l-1.923 6.17c-.047.16-.103.264-.167.312a.532.532 0 01-.304.08h-.687c-.151 0-.255-.024-.32-.08-.063-.056-.119-.16-.15-.32l-1.238-5.148-1.23 5.14c-.04.16-.087.264-.15.32-.065.056-.177.08-.32.08zm10.256.215c-.415 0-.83-.048-1.229-.143-.399-.096-.71-.2-.918-.32-.128-.071-.215-.151-.247-.223a.563.563 0 01-.048-.224v-.407c0-.167.064-.247.183-.247.048 0 .096.008.144.024.048.016.12.048.2.08.27.12.567.215.886.28.328.064.647.096.975.096.503 0 .894-.088 1.165-.264a.86.86 0 00.415-.758.777.777 0 00-.215-.559c-.144-.151-.416-.287-.807-.414l-1.157-.36c-.583-.183-1.014-.454-1.277-.813a1.902 1.902 0 01-.4-1.158c0-.335.073-.63.216-.886.144-.255.335-.479.575-.654.24-.184.51-.32.83-.415.32-.096.655-.136 1.006-.136.175 0 .359.008.535.032.183.024.35.056.518.088.16.04.312.08.455.127.144.048.256.096.336.144a.69.69 0 01.24.2.43.43 0 01.071.263v.375c0 .168-.064.256-.184.256a.83.83 0 01-.303-.096 3.652 3.652 0 00-1.532-.311c-.455 0-.815.071-1.062.223-.248.152-.375.383-.375.71 0 .224.08.416.24.567.159.152.454.304.877.44l1.134.358c.574.184.99.44 1.237.767.247.327.367.702.367 1.117 0 .343-.072.655-.207.926-.144.272-.336.511-.583.703-.248.2-.543.343-.886.447-.36.111-.734.167-1.142.167zM21.698 16.207c-2.626 1.94-6.442 2.969-9.722 2.969-4.598 0-8.74-1.7-11.87-4.526-.247-.223-.024-.527.27-.351 3.384 1.963 7.559 3.153 11.877 3.153 2.914 0 6.114-.607 9.06-1.852.439-.2.814.287.385.607zM22.792 14.961c-.336-.43-2.22-.207-3.074-.103-.255.032-.295-.192-.063-.36 1.5-1.053 3.967-.75 4.254-.399.287.36-.08 2.826-1.485 4.007-.215.184-.423.088-.327-.151.32-.79 1.03-2.57.695-2.994z" />
+                            </svg>
+                            <span>AWS</span>
+                        </div>
+                        <div class="tech-stack__item" title="TensorRT">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0L1.608 6v12L12 24l10.392-6V6L12 0zm-1.2 17.28l-4.8-2.4V9.12l4.8 2.4v5.76zm.6-6.9L6.6 8.04 12 5.7l4.8 2.34-5.4 2.34zm5.4 4.5l-4.8 2.4v-5.76l4.8-2.4v5.76z" />
+                            </svg>
+                            <span>TensorRT</span>
+                        </div>
+                        <div class="tech-stack__item" title="Triton">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.236L19.09 7.5 12 10.764 4.91 7.5 12 4.236zM4 9.236l7 3.5V19.5l-7-3.5V9.236zm16 0v6.764l-7 3.5v-6.764l7-3.5z" />
+                            </svg>
+                            <span>Triton</span>
+                        </div>
+                        <div class="tech-stack__item" title="Airflow">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2L2 7v10l10 5 10-5V7L12 2z" />
+                            </svg>
+                            <span>Airflow</span>
+                        </div>
+                        <div class="tech-stack__item" title="GCP">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12.19 2.38a9.344 9.344 0 00-9.234 6.893c.053-.02-.055.013 0 0-3.875 2.551-3.922 8.11-.247 10.941l.006-.007-.007.03a6.717 6.717 0 004.077 1.356h5.173l.03.03h5.192c6.687.053 9.376-8.605 3.835-12.35a9.365 9.365 0 00-8.825-6.893z" />
+                            </svg>
+                            <span>GCP</span>
+                        </div>
+                        <div class="tech-stack__item" title="Git">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.546 10.93L13.067.452a1.55 1.55 0 00-2.188 0L8.708 2.627l2.76 2.76a1.838 1.838 0 012.327 2.341l2.658 2.66a1.838 1.838 0 011.9 3.039 1.837 1.837 0 01-2.6 0 1.846 1.846 0 01-.404-1.996L12.86 8.955v6.525a1.844 1.844 0 01.5.273 1.84 1.84 0 010 2.6 1.84 1.84 0 01-2.6 0 1.84 1.84 0 010-2.6c.19-.19.406-.344.64-.454V8.839a1.834 1.834 0 01-.64-.454 1.844 1.844 0 01-.336-2.076L7.71 3.6.452 10.859a1.55 1.55 0 000 2.188l10.48 10.477a1.55 1.55 0 002.186 0l10.428-10.405a1.545 1.545 0 000-2.189z" />
+                            </svg>
+                            <span>Git</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & APIs -->
+                <div class="tech-stack__category">
+                    <h3 class="tech-stack__category-title">Backend & APIs</h3>
+                    <div class="tech-stack__items">
+                        <div class="tech-stack__item" title="FastAPI">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 0C5.375 0 0 5.375 0 12c0 6.627 5.375 12 12 12 6.626 0 12-5.373 12-12 0-6.625-5.373-12-12-12zm-.624 21.62v-7.528H7.19L13.203 2.38v7.528h4.029L11.376 21.62z" />
+                            </svg>
+                            <span>FastAPI</span>
+                        </div>
+                        <div class="tech-stack__item" title="PostgreSQL">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M23.5594 14.7228a.5269.5269 0 00-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3418-2.2405.2054-2.3863.1191a.5.5 0 00.0281-.1927v-.5029c.0281-.1654.0422-.316.0422-.4525 0-2.0558-.7382-4.0557-2.1012-5.7018-.1654-.1927-.3449-.3855-.5387-.5642a10.083 10.083 0 00-.2883-.2321 7.9093 7.9093 0 00-.8235-.5924c-.4487.0141-.8798-.0563-1.2546-.2054a3.68 3.68 0 01-.0844-.0422c-.0281-.0141-.0563-.0281-.0844-.0281l-.1127-.0563c.0985-.1654.1832-.3308.2538-.5103.1127-.2883.197-.5765.2538-.8648.0141-.0844.0281-.1548.0281-.2392 0-.3308-.0985-.6472-.2819-.9214-.393-.5783-.9495-.9495-1.59-1.0481-.2392-.0422-.4768-.0422-.7151-.0141-1.2546.1127-2.4249.787-3.3465 1.9002-.0422.0422-.0704.0985-.0985.1408-.0985-.0422-.2111-.0844-.3237-.1127-.3589-.0704-.7319-.0985-1.1049-.0844-.4628.0141-.9214.0985-1.3562.2392a5.6423 5.6423 0 00-1.2405.5642c-.1268.0704-.2538.1548-.3667.2392C6.1008 5.9325 3.7344 9.0622 3.6218 12.8088c-.0141.5924.0141 1.199.0985 1.7773.0281.1408.0563.2957.0844.4384.1549.8094.4346 1.5761.8236 2.2687.139.2538.2961.5076.4628.7473.3027.4384.6617.8376 1.063 1.1939.2252.1972.4628.38.7144.5361.7038.4487 1.4921.7329 2.3162.8376.6899.0844 1.4218.0704 2.1259-.0563.3027-.0563.6054-.1408.8939-.2538.169-.0563.3237-.1268.4909-.2111.2111.1268.4362.2252.6754.2957.183.0563.3808.0985.5783.1268.0844.0141.183.0141.2815.0141.1972 0 .3949-.0141.5924-.0422l.0844-.0141c.0844-.0141.169-.0281.2533-.0563.0281 0 .0563-.0141.0844-.0141.0563-.0141.1127-.0281.169-.0422.0422-.0141.0844-.0281.1268-.0422a5.6598 5.6598 0 00.7475-.3449c.169-.0985.3308-.2111.4768-.3308.0985-.0704.197-.1549.2815-.2392.1268-.1268.2538-.2538.3667-.393.1549-.1972.2957-.4087.4206-.6336.1268-.2252.2392-.4628.3308-.7144.0563-.1549.0985-.3237.1408-.4909.0422-.1549.0704-.3237.0985-.4909.0704-.4346.0985-.8798.0844-1.3284 0-.1268-.0141-.2533-.0281-.38.2252.0844.4768.1408.7473.1689.0141 0 .0281 0 .0422.0141.2111.0281.4346.0422.6617.0281.1972-.0141.393-.0281.5921-.0563l.0844-.0141c.1549-.0281.3098-.0563.4628-.0985.0704-.0141.1408-.0422.2111-.0563l.183-.0563c.0844-.0281.1689-.0563.2533-.0844l.1689-.0704.2252-.1127c.0563-.0281.1127-.0563.169-.0844.0422 0 .0844-.0281.1268-.0563.1127-.0704.2252-.14.3237-.2252l.1268-.1127c.0845-.0704.1549-.1408.2252-.2252.0844-.0844.1549-.1689.2252-.2674.0704-.0985.1268-.197.183-.2957.0281-.0422.0563-.0844.0704-.1268.0141-.0422.0281-.0704.0422-.1127.0563-.1408.0985-.2815.1268-.4346.0141-.0985.0281-.2111.0281-.3237s-.0141-.2252-.0422-.3237c-.0281-.0985-.0704-.1831-.1268-.2674a.5034.5034 0 00-.0844-.1127z" />
+                            </svg>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="tech-stack__item" title="Redis">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M10.5 2.661l.54.997-1.797.644 2.409.166.592 1.12-1.272-.147-.324.603-1.063-.682-2.12.476 1.87-.64-.612-1.135 1.623-.075-.523-.973L10.5 2.66zm-1.177 3.066l.505.9-1.373.143 1.198.46-.342.706-1.164-.68-1.06.545.443-.77-1.065-.742 1.461.13-.218-.65 1.615.958zm8.248.182l3.238.67-3.238.669v1.335l-2.809-.927v1.69l-3.752-1.499 3.752-1.5v1.69l2.809-.927V5.909zm-1.46 3.622l-2.097 1.525 2.19.92 2.097-.577v1.12L21 13.387l-2.698.604-2.19-1.023-2.81 1.023-2.19-1.023-2.81 1.023V12.87L5.605 11.91l2.697-.577 2.19.92 2.81-.92 2.19.92 2.81-.92v-1.002l-2.81.704-2.19-.92-2.097 1.525-2.19-.92-2.81.577V9.377l2.81-.577 2.19-.92 2.097 1.525 2.19-.92 2.81.577V7.897l-2.81.704-2.19-.92-2.097 1.525-2.19-.92-2.81.577V7.697l2.81-.577 6.388 2.411zm-6.388 5.667l-2.81-.577V16.77l2.81.577V12.67z" />
+                            </svg>
+                            <span>Redis</span>
+                        </div>
+                        <div class="tech-stack__item" title="LangChain">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zm-1-13h2v6h-2zm0 8h2v2h-2z" />
+                            </svg>
+                            <span>LangChain</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section__divider"></div>
+
+    <!-- ========================================================================
+       RESEARCH INTERESTS
+       ======================================================================== -->
+    <section class="section section--fold" id="research">
+        <div class="container container--narrow">
+            <header class="section__header">
+                <span class="section__label">Research Focus</span>
+                <h2 class="section__title">Current Interests</h2>
+            </header>
+
+            <div class="profile">
+                <div class="profile__intro">
+                    <p>
+                        My research interests center on making machine learning systems more
+                        <strong>robust, efficient, and deployable</strong>. I'm particularly focused on:
+                    </p>
+                    <ul style="margin-top: var(--space-6); list-style: none;">
+                        <li style="margin-bottom: var(--space-4); padding-left: var(--space-6); position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent);">→</span>
+                            <strong>Object Detection & Tracking</strong> — Real-time localization in constrained
+                            environments
+                        </li>
+                        <li style="margin-bottom: var(--space-4); padding-left: var(--space-6); position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent);">→</span>
+                            <strong>Segmentation</strong> — Precise boundary delineation for industrial applications
+                        </li>
+                        <li style="margin-bottom: var(--space-4); padding-left: var(--space-6); position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent);">→</span>
+                            <strong>Self-Supervised Learning</strong> — Reducing annotation costs at scale
+                        </li>
+                        <li style="padding-left: var(--space-6); position: relative;">
+                            <span style="position: absolute; left: 0; color: var(--accent);">→</span>
+                            <strong>Edge Optimization</strong> — Inference under strict latency and power constraints
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="profile__experience">
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">Computer Vision</h3>
+                        <p class="experience-item__role">Detection, Tracking, Segmentation</p>
+                        <span class="experience-item__period">PyTorch • Detectron2 • YOLO</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">MLOps</h3>
+                        <p class="experience-item__role">End-to-End Pipeline Design</p>
+                        <span class="experience-item__period">MLflow • Docker • CI/CD</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">Edge AI</h3>
+                        <p class="experience-item__role">Optimized Inference</p>
+                        <span class="experience-item__period">TensorRT • OpenVINO • Triton</span>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3 class="experience-item__company">LLM Systems</h3>
+                        <p class="experience-item__role">RAG, Agents, Fine-tuning</p>
+                        <span class="experience-item__period">LangChain • Vector DBs • FastAPI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================================
+       FOOTER / CONTACT
+       ======================================================================== -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer__content">
+                <h2 class="footer__cta">
+                    Let's build something<br>
+                    <span class="text-accent">intelligent</span> together.
+                </h2>
+
+                <nav class="footer__links" aria-label="Contact links">
+                    <a href="mailto:ola@example.com" class="footer__link">Email</a>
+                    <a href="https://linkedin.com/in/olaaluko" target="_blank" rel="noopener noreferrer"
+                        class="footer__link">LinkedIn</a>
+                    <a href="https://github.com/olaaluko" target="_blank" rel="noopener noreferrer"
+                        class="footer__link">GitHub</a>
+                </nav>
+
+                <p class="footer__copyright">
+                    © 2026 Ola Aluko. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
